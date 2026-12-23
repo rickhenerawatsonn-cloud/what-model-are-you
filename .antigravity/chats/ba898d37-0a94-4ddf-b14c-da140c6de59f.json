@@ -3,6 +3,31 @@
   "name": "what model are you",
   "createdAt": "2026-12-23T04:25:23.223Z",
   "filename": "ba898d37-0a94-4ddf-b14c-da140c6de59f.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "b734895c-1aa6-4eee-811b-054ff7440bac",
+      "role": "user",
+      "content": "what model are you",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-23T04:25:45.709Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "cc8b0420-d404-4fad-84ef-0a9b27323385",
+      "role": "agent",
+      "content": "I'm **Gemini Helium**, a large language model built by Google (running with high reasoning effort).",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "b734895c-1aa6-4eee-811b-054ff7440bac",
+      "created_at": "2026-12-23T04:25:52.393Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
