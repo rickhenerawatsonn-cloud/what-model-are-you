@@ -52,6 +52,30 @@
       "created_at": "2026-12-23T04:26:33.327Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "7e33fdfb-d548-4fc1-89f9-677453322c30",
+      "role": "user",
+      "content": "how do I send you my rbxlx file",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-23T04:26:56.796Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "a880a91a-2175-4646-9f39-febaa89764f7",
+      "role": "agent",
+      "content": "First, make sure it's saved as **XML** (not binary `.rbxl`): in Roblox Studio, go to **File → Save to File As…** and pick **Roblox XML Place Files (`*.rbxlx`)**.\n\nThen send it in whichever way works best for you:\n\n1. **Attach it in the chat** — if your chat input supports file uploads, attach the `.rbxlx` directly. If it rejects the `.rbxlx` extension, rename a copy to **`.xml`** or **`.txt`** (it's just plain XML text).\n2. **Paste it into a message** — works well for small files.\n3. **Add it via GitHub** — if the file is already in a GitHub repo, you can tap the GitHub mark at the top of the chat to connect that repository and I'll be able to read it from the project.\n\n> **Tip if the file is huge:** Large places often have lots of embedded terrain/union data. If it's too big to attach, right-click just the model/folder/scripts you want me to look at in Studio's Explorer → **Save to File…** as **`.rbxmx`** (XML model), and send that instead.",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "7e33fdfb-d548-4fc1-89f9-677453322c30",
+      "created_at": "2026-12-23T04:27:03.798Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
